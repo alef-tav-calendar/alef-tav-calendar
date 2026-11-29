@@ -945,8 +945,11 @@ Moses:
 ![Month 9 Benjamin](09_benjamin_1.jpg)  
 **Figure 38.** *Benjamin: calendar month region (9th Noah / 3rd Moses).*
 
-![Month 9 Benjamin](09_benjamin_2.jpg)  
+![Month 9 Benjamin base star region](09_benjamin_2.jpg)  
 **Figure 39.** *Benjamin: base star region.*
+
+![Month 9 Benjamin wolf](09_benjamin_3.jpg)  
+**Figure 39.** *Benjamin: wolf.*
 
 Rachel
  - son of sorrow/panting Ben-oni - difficult
