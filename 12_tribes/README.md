@@ -1021,6 +1021,7 @@ Moses:
 
 ![Month 10 Dan Serpent](10_dan_3.jpg)  
 **Figure 42.** *Dan: horned adder serpent.*
+ - Greek and Roman culture saw this horned adder head as one of the claws of the crab.
 
 ![Month 10 Dan Lion](10_dan_4.jpg)  
 **Figure 43.** *Dan: lion*
@@ -1099,8 +1100,27 @@ Moses:
 ![Month 11 Asher](11_asher_1.jpg)  
 **Figure 45.** *Asher: calendar month region (11th Noah / 5th Moses).*
 
-![Month 11 Asher](11_asher_2.jpg)  
-**Figure 46.** *Asher: base star region.* Image pending.
+![Month 11 Asher base star region](11_asher_2.jpg)  
+**Figure 46.** *Asher: base star region.*
+
+![Month 11 Asher Happy](11_asher_3.jpg)  
+**Figure 46.** *Asher: happy.*
+
+![Month 11 Asher Foot dipped in oil](11_asher_4.jpg)  
+**Figure 46.** *Asher: foot dipped in oil.*
+
+Leah:
+ - Asher = happy - found
+
+Jacob
+ - rich food - not found yet
+ - royal dainties - not found yet
+
+Moses
+ - dip his foot in oil - found
+ - locks will be iron and bronze - not found yet.
+ - leisurely walk - may relate to the foot dipped in oil above?
+
 ---
 
 ## Naphtali
@@ -1146,7 +1166,7 @@ Moses:
 **Figure 47.** *Naphtali: calendar month region (12th Noah / 6th Moses).*
 
 ![Month 12 Naphtali](12_naphtali_2.jpg)  
-**Figure 48.** *Naphtali: base star region.* Image pending.
+**Figure 48.** *Naphtali: base star region.*
 
 ---
 
