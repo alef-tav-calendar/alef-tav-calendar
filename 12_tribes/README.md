@@ -3,7 +3,7 @@ This page contains preliminary research notes investigating if the Moon's 12-mon
 
 ## Table of Contents
 
- - [Figures](#figures) - index of all 43 figures
+ - [Figures](#figures) - index of all 48 figures
  - [Judah](#judah) - 1st (Noah) / 7th (Moses)
  - [Issachar](#issachar) - 2nd (Noah) / 8th (Moses)
  - [Zebulun](#zebulun) - 3rd (Noah) / 9th (Moses)
@@ -24,27 +24,29 @@ This page contains preliminary research notes investigating if the Moon's 12-mon
 
 | Figure | Subject | | Figure | Subject |
 | ---: |---|---| ---: |---|
-| 1 | Precession of the equinoxes | | 23 | Simeon: base star region |
-| 2 | Judah: calendar month region | | 24 | Simeon: sword, anger, slain |
-| 3 | Judah: Yod/Hand, lion | | 25 | Simeon: slain man 1 |
-| 4 | Judah: lion, donkey & vine, garments | | 26 | Simeon: slain man 2 |
-| 5 | Issachar: calendar month region | | 27 | Simeon: slain man 3 |
-| 6 | Issachar: base star region | | 28 | Gad: calendar month region |
-| 7 | Issachar: two donkeys | | 29 | Gad: star region, lion |
-| 8 | Issachar: servant | | 30 | Levi: calendar month region (pending) |
-| 9 | Issachar: wages scales | | 31 | Levi: base star region (pending) |
-| 10 | Issachar: woman and mandrakes | | 32 | Ephraim: calendar month region |
-| 11 | Issachar/Zebulun: seas, treasures of the sand | | 33 | Ephraim: base star region (pending) |
-| 12 | Issachar/Zebulun: mountain and sacrifices | | 34 | Manasseh: calendar month region |
-| 13 | Issachar/Zebulun: altar | | 35 | Manasseh: base star region (pending) |
-| 14 | Zebulun: calendar month region | | 36 | Benjamin: calendar month region |
-| 15–18 | Zebulun: shared regions (Figures 6, 11–13) | | 37 | Benjamin: base star region (pending) |
-| 19 | Map of tribal land allotments | | 38 | Dan: calendar month region |
-| 20 | Reuben: calendar month region | | 39 | Dan: base star region (pending) |
-| 21 | Reuben: base star region | | 40 | Asher: calendar month region |
-| 22 | Simeon: calendar month region | | 41 | Asher: base star region (pending) |
-|  |  | | 42 | Naphtali: calendar month region |
-|  |  | | 43 | Naphtali: base star region (pending) |
+| 1 | Precession of the equinoxes | | 27 | Simeon: slain man 3 |
+| 2 | Judah: calendar month region | | 28 | Gad: calendar month region |
+| 3 | Judah: Yod/Hand, lion | | 29 | Gad: star region, lion |
+| 4 | Judah: lion, donkey & vine, garments | | 30 | Levi: calendar month region (pending) |
+| 5 | Issachar: calendar month region | | 31 | Levi: base star region (pending) |
+| 6 | Issachar: base star region | | 32 | Ephraim: calendar month region |
+| 7 | Issachar: two donkeys | | 33 | Ephraim: calendar month region (padded Levi month) |
+| 8 | Issachar: servant | | 34 | Ephraim: base star region (pending) |
+| 9 | Issachar: wages scales | | 35 | Ephraim: Ox and horns |
+| 10 | Issachar: woman and mandrakes | | 36 | Manasseh: calendar month region |
+| 11 | Issachar/Zebulun: seas, treasures of the sand | | 37 | Manasseh: base star region (pending) |
+| 12 | Issachar/Zebulun: mountain and sacrifices | | 38 | Benjamin: calendar month region |
+| 13 | Issachar/Zebulun: altar | | 39 | Benjamin: base star region (pending) |
+| 14 | Zebulun: calendar month region | | 40 | Dan: calendar month region |
+| 15–18 | Zebulun: shared regions (Figures 6, 11–13) | | 41 | Dan: base star region |
+| 19 | Map of tribal land allotments | | 42 | Dan: horned adder serpent |
+| 20 | Reuben: calendar month region | | 43 | Dan: lion |
+| 21 | Reuben: base star region | | 44 | Map of Canaan, Lion leaping from Bashan |
+| 22 | Simeon: calendar month region | | 45 | Asher: calendar month region |
+| 23 | Simeon: base star region | | 46 | Asher: base star region (pending) |
+| 24 | Simeon: sword, anger, slain | | 47 | Naphtali: calendar month region |
+| 25 | Simeon: slain man 1 | | 48 | Naphtali: base star region (pending) |
+| 26 | Simeon: slain man 2 | |  |  |
 
 Helps:
  - Use the horizon line to bisect the ecliptic path of the moon with apparent shapes in the Milky Way.
@@ -847,9 +849,12 @@ Moses of Joseph - Ephraim's dad:
 ![Month 7 Ephraim](07_ephraim_1.jpg)  
 **Figure 32.** *Ephraim: calendar month region (7th Noah / 1st Moses).*
 
+- Between Gad and Ephraim there seems to be a jump in the region that was being being observed.   Within this region an additional month was attached (Levi) on in order to keep the lunar and solar calendars in sync with spring equinox.  The padded month would represent Levi/attached.
+![Month 7 Ephraim](07_ephraim_1.1.jpg)  
+**Figure 33.** *Ephraim: calendar month region (7th Noah / 1st Moses) - padded Levi month.*
+
 ![Month 7 Ephraim](07_ephraim_2.jpg)  
-**Figure 33.** *Ephraim: base star region.*.
-- Between Gad and Ephraim there seems to be a jump in which region is being observed.   Within this region an additional month was attached on in order to keep the lunar and solar calendars in sync.  The padded month would represent Levi/attached.
+**Figure 34.** *Ephraim: base star region.*
 - Allot of blessings pertain to Joseph how he receives a double portion through his two sons which becomes the tribes of Ephraim and Manasseh.   Ephraim meaning double-fruit could have related to the firstfruits (בִּכּוּרִים) which is also Passover in calendar terms.  The feast of firstfruits was not just `fruit` as in the sense of Ephraim's name but at that time of year the main crop was barly and early flax.  
 > Joseph named the firstborn Manasseh,  
 > “For,” he said,  
@@ -861,11 +866,11 @@ Moses of Joseph - Ephraim's dad:
 - The ten-thousands of Ephraim and thousands of Manasseh may relate to this dense region of starts these months pertain to as per the above image.
 
 ![Ephraim Ox](07_ephraim_3.jpg)  
-**Figure 34.** *Ephraim: Ox and horns*
+**Figure 35.** *Ephraim: Ox and horns*
 
-- Earth's orbit as well as the rotation cause this "Ox" region to move/set toward the western horizon.  This may be alluded to in "pushing the peoples all at once to the ends of the earth/land.
-- There are regions that resemble archers, head of joseph, crown of the head.  However they are out of sequence with this calendar.
-
+- Earth's orbit as well as the rotation cause this "Ox" region to move/set toward the western horizon.  This may be alluded to in "pushing the peoples all at once to the ends of the earth/land. 
+- There are regions that resemble archers, head of joseph, crown of the head.  However they are out of sequence with this calendar. 
+- Ox in Latin is *Taurus*.  Ox in ancient Greek is *Taûros (Ταῦρος)*.  Similar calendar region.
 
 
 ---
@@ -891,10 +896,10 @@ Moses of Joseph - Ephraim's dad:
 The verses for Joseph are under Ephraim above.
 
 ![Month 8 Manasseh](08_manasseh_1.jpg)  
-**Figure 34.** *Manasseh: calendar month region (8th Noah / 2nd Moses).*
+**Figure 36.** *Manasseh: calendar month region (8th Noah / 2nd Moses).*
 
 ![Month 8 Manasseh](07_ephraim_2.jpg)  
-**Figure 35.** *Manasseh: base star region.* Image pending.
+**Figure 37.** *Manasseh: base star region.* Image pending.
 
 ---
 
@@ -938,10 +943,29 @@ Moses:
 > Deut 33:12  
 
 ![Month 9 Benjamin](09_benjamin_1.jpg)  
-**Figure 36.** *Benjamin: calendar month region (9th Noah / 3rd Moses).*
+**Figure 38.** *Benjamin: calendar month region (9th Noah / 3rd Moses).*
 
 ![Month 9 Benjamin](09_benjamin_2.jpg)  
-**Figure 37.** *Benjamin: base star region.* Image pending.
+**Figure 39.** *Benjamin: base star region.*
+
+Rachel
+ - son of sorrow/panting Ben-oni - difficult
+  - strongs and other lexicons have word families related to `toil` and `panting` which relates to hard birthing labour.  Difficult to tell if the panting may relate to the wolf below.
+ - son of right hand Benjamin - not found
+
+Jacob:
+ - wolf - found
+  - morning devour the prey
+  - evening divides the spoil
+    - this mini paralel poem morning/evening; devour the prey/divides the spoil.
+    - varous photos show red nebulae in these regions.
+    - difficult to tell if it is asking us to look at the same region at two different times: morning, then evening?
+
+Moses:
+ - security, shields - not found
+ - dwells between His shoulders - not found
+
+
 ---
 
 ## Dan
@@ -987,10 +1011,44 @@ Moses:
 
 
 ![Month 10 Dan](10_dan_1.jpg)   
-**Figure 38.** *Dan: calendar month region (10th Noah / 4th Moses).*
+**Figure 40.** *Dan: calendar month region (10th Noah / 4th Moses).*
 
-![Month 10 Dan](10_dan_2.jpg)  
-**Figure 39.** *Dan: base star region.* Image pending.
+![Month 10 Dan Base star region](10_dan_2.jpg)  
+**Figure 41.** *Dan: base star region.*
+
+![Month 10 Dan Serpent](10_dan_3.jpg)  
+**Figure 42.** *Dan: horned adder serpent.*
+
+![Month 10 Dan Lion](10_dan_4.jpg)  
+**Figure 43.** *Dan: lion*
+- The lion of Dan.
+
+![Map of land of Canaan - Lion leaping from Bashan](10_dan_5.jpg)  
+**Figure 44.** *Map of land of Canaan with Lion leaping from Bashan*
+ - Lion leaping from Bashan is on the right.
+  - The Latin word for lion is *Leo*, Greek is *léōn (Λέων)* and matches the same calendar region.
+ - **The Map** of the land of Canaan: North=right, East=down, South=left, West=up.  The promise land of Canaan is a central theme of Genesis to Joshuah and becomes the Land of Israel.
+  - 2 lions: Lion of Judah, and Lion of Dan.
+  - Hebrew word: Kinorret means "Small Harp/Lire".  This Sea of Galilee region resembles the original Hebrew name: *Yom Kinnoret* or *Small Harp Sea*
+   - Bashan is East of the Sea of Kinorret ( below the sea on the map ).
+  - The Hebrew word Canaan means "bend the knee" or "servant" - we find a servant on bent knees.
+  - The patriarchs were asked to see the promised land of Canaan.
+
+
+Rachel:
+ - judge - not found difficult unless it relates to the lion below?
+
+Jacob
+ - judge
+ - serpent/horned snake - found
+  - The Head of the horned snake resembles a crab claw.  Latin word for crab is *cancer* (genitive Cancri).  Ancient Greek word for crab is *Karkínos (Καρκίνος)* in Latin and Greek calendar seperate the *crab* region from the *lion* region as seperate months.
+ - bites horses heals - not found yet
+  - horse rider falls backward - not found yet
+
+Moses:
+ - lion's whelp - found
+ - leaps from Bashan - found
+ 
 ---
 
 ## Asher
@@ -1036,10 +1094,10 @@ Moses:
 
 
 ![Month 11 Asher](11_asher_1.jpg)  
-**Figure 40.** *Asher: calendar month region (11th Noah / 5th Moses).*
+**Figure 45.** *Asher: calendar month region (11th Noah / 5th Moses).*
 
 ![Month 11 Asher](11_asher_2.jpg)  
-**Figure 41.** *Asher: base star region.* Image pending.
+**Figure 46.** *Asher: base star region.* Image pending.
 ---
 
 ## Naphtali
@@ -1082,10 +1140,10 @@ Moses:
 
 
 ![Month 12 Naphtali](12_naphtali_1.jpg)  
-**Figure 42.** *Naphtali: calendar month region (12th Noah / 6th Moses).*
+**Figure 47.** *Naphtali: calendar month region (12th Noah / 6th Moses).*
 
 ![Month 12 Naphtali](12_naphtali_2.jpg)  
-**Figure 43.** *Naphtali: base star region.* Image pending.
+**Figure 48.** *Naphtali: base star region.* Image pending.
 
 ---
 
