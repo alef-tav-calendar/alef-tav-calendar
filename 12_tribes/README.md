@@ -103,7 +103,7 @@ Difficulties:
 | -1722 | 36 | Exodus 1 | Exodus Moses narrative (approximate) |
 
 
-![Equinox moved about 36 days from Adam to Moses](00_precession.jpg)  
+![Equinox moved about 36 days from Adam to Moses](media/00_precession.jpg)  
 **Figure 1.** *Precession of the equinoxes.* Equinox drift from the Genesis 1 narrative to Moses, about 36 days.
 
 TODO: link to study - in Genesis they are wandering Shepherds, Moses updates the calendar system where 1st month is Exodus/Passover/Spring setting the stage for a calendar optimal for farming the land which was obtained under Joshua.
@@ -172,7 +172,7 @@ Moses
 > And may You be a help against his adversaries.”  
 > Deut 33:7  
 
-![Month 1 Judah](01_judah_1.jpg)  
+![Month 1 Judah](media/01_judah_1.jpg)  
 **Figure 2.** *Judah: calendar month region (1st Noah / 7th Moses).* Using the chronology in the table above, the Exodus narrative is approximately -1722 and Joseph's birth narrative approximately -2182. Moon in the region of the Yod/Hand. The first line shows the Sun's path over one lunar month; the second line shows the Moon's path over the same month.
 
 To date I've found only 4 apparent shapes of lions in the Milky Way - See [Appendix A](#appendix-a).  There are 3 tribal blessings that reference lions:
@@ -182,7 +182,7 @@ To date I've found only 4 apparent shapes of lions in the Milky Way - See [Appen
 
 I choose to start with Judah blessing by Jacob as it references the Yod/Hand shape.
 
-![Judah, hand, lion](01_judah_2.jpg)  
+![Judah, hand, lion](media/01_judah_2.jpg)  
 **Figure 3.** *Judah: Yod/Hand and lion.* Found in the wrong calendar region. Fits the lion of Dan better, however the vine, donkey and robes could match Judah.
 
 Below clockwise:
@@ -191,7 +191,7 @@ Below clockwise:
 - foal, donkey's colt, vine
 - garments/robes washed in wine/blood of grapes
   - red and purple garments were costly and were worn by royalty so the robes could infer the scepter and rulers staff.
-![clockwise region, lion, donkey & vine, garments](01_judah_3.jpg)  
+![clockwise region, lion, donkey & vine, garments](media/01_judah_3.jpg)  
 **Figure 4.** *Judah: star region, lion, donkey & vine, garments.* Clockwise: star region, lion, foal/donkey's colt/vine, garments washed in wine/blood of grapes.
 
 I'm including these difficulties in order to stay honest.  TODO: Investigate if Jacob and Moses ascribed different regions.  As we are using the tribal order of Moses in Numbers I'll try to note the differences.
@@ -272,35 +272,35 @@ Moses combines Zebulun and Issachar referring to them as "they will":
 > And the hidden treasures of the sand."  
 > Deut 33:18-19
 
-![Month 2 Issachar](02_issachar_1.jpg)  
+![Month 2 Issachar](media/02_issachar_1.jpg)  
 **Figure 5.** *Issachar: calendar month region (2nd Noah / 8th Moses).*
 
-![Issachar base star region](02_issachar_2.jpg)  
+![Issachar base star region](media/02_issachar_2.jpg)  
 **Figure 6.** *Issachar: base star region.* Shared with Zebulun.
 
-![Issachar Donkey](02_issachar_3.jpg)  
+![Issachar Donkey](media/02_issachar_3.jpg)  
 **Figure 7.** *Issachar: two donkeys in the star region.* “A strong donkey lying down between two sheepfolds/burdens” (Gen 49:14).
 
-![Issachar Servant](02_issachar_4.jpg)  
+![Issachar Servant](media/02_issachar_4.jpg)  
 **Figure 8.** *Issachar: servant at forced labor.*
 
-![Issachar Wages/Scale](02_issachar_5.jpg)  
+![Issachar Wages/Scale](media/02_issachar_5.jpg)  
 **Figure 9.** *Issachar: wages weighed in balance scales.*  
 > Then I said to them,  
 > “If it is agreeable to you, give me my-wages (שְׂכָרִ֖י); and if not, refrain.”  
 > So they weighed out for my-wages (שְׂכָרִ֖י) thirty pieces of silver.  
 > Zechariah 11:12  
 
-![Issachar Woman and Mandrake](02_issachar_6.jpg)  
+![Issachar Woman and Mandrake](media/02_issachar_6.jpg)  
 **Figure 10.** *Issachar: woman and mandrakes.* From the Leah narrative (Gen 30:14-18).
 
-![Issachar Seas, Treasures of the sand](02_issachar_7.jpg)  
+![Issachar Seas, Treasures of the sand](media/02_issachar_7.jpg)  
 **Figure 11.** *Issachar/Zebulun: abundance of the seas, treasures of the sand.* Ships may be the white sails.
 
-![Issachar mountain and sacrifices](02_issachar_8.jpg)  
+![Issachar mountain and sacrifices](media/02_issachar_8.jpg)  
 **Figure 12.** *Issachar/Zebulun: mountain and sacrifices.*
 
-![Issachar altar](02_issachar_9.jpg)  
+![Issachar altar](media/02_issachar_9.jpg)  
 **Figure 13.** *Issachar/Zebulun: altar.*
 
 Leah:
@@ -364,19 +364,19 @@ Moses:
 
 ---
 
-![Month 3 Zebulun](03_zebulun_1.jpg)  
+![Month 3 Zebulun](media/03_zebulun_1.jpg)  
 **Figure 14.** *Zebulun: calendar month region (3rd Noah / 9th Moses).*
 
-![Zebulun base star region](02_issachar_2.jpg)  
+![Zebulun base star region](media/02_issachar_2.jpg)  
 **Figure 15.** *Zebulun: base star region.* Same image as Figure 6, shared with Issachar.
 
-![Zebulun Seas, Treasures of the sand](02_issachar_7.jpg)  
+![Zebulun Seas, Treasures of the sand](media/02_issachar_7.jpg)  
 **Figure 16.** *Zebulun: seashore, haven for ships, treasures of the sand.* Same image as Figure 11, shared with Issachar.
 
-![Zebulun mountain and sacrifices](02_issachar_8.jpg)  
+![Zebulun mountain and sacrifices](media/02_issachar_8.jpg)  
 **Figure 17.** *Zebulun: mountain and sacrifices.* Same image as Figure 12, shared with Issachar.
 
-![Zebulun altar](02_issachar_9.jpg)  
+![Zebulun altar](media/02_issachar_9.jpg)  
 **Figure 18.** *Zebulun: altar.* Same image as Figure 13, shared with Issachar.
 
 Leah:
@@ -409,7 +409,7 @@ Today there are "havens for ships" with modern man-mad sea walls with ports and 
 - The largest has several names: Haifa Bay, Haifa Harbor, Haifa Port, Kishon Port, Kishon Harbor. This region is where the river Kishon empties into the Mediterranean sea and is a natural harbor for ships.
 
 All of the small ports and marinas mimic the natural haven for ships at Haifa: they have man-made protective sea walls on the south and west, with openings to the north for ships to enter and exit.  This huge Haifa Bay opens to the north, which may be what was inferred when Genesis 49:13 reads "his flank shall be toward Sidon"—that is, ships from Sidon could trade at Haifa Bay.  It may be that the fertile Jezreel Valley farmland of Zebulun profited greatly from the Haifa Bay sea port that was in Asher.
-![Map of Israel at time of Joshua - wikipedia](12_Tribes_of_Israel_Map.jpg)  
+![Map of Israel at time of Joshua - wikipedia](media/12_Tribes_of_Israel_Map.jpg)  
 **Figure 19.** *Map of tribal land allotments after Joshua.*
 
 TODO: if it is not describing the land of Israel but rather Nebulae then the mountain and sacrifices may be describing the large Ox Shape above the treasure in the sand.  Dark nebulae rising up likened to smoke rising off the sacrifice.
@@ -456,10 +456,10 @@ Moses:
 > Nor his men be few.   
 > Deut 33:6  
 
-![Month 4 Reuben](04_reuben_1.jpg)  
+![Month 4 Reuben](media/04_reuben_1.jpg)  
 **Figure 20.** *Reuben: calendar month region (4th Noah / 10th Moses).*
 
-![Reuben base star region](04_reuben_2.jpg)  
+![Reuben base star region](media/04_reuben_2.jpg)  
 **Figure 21.** *Reuben: base star region* (left). *See a son, bed, couch* (right).
 
 Leah:
@@ -518,22 +518,22 @@ Moses does not mention Simeon in the blessings of Deut 33. A Simeonite, Zimri, b
 > Josh 19:1-2  
 
 
-![Month 5 Simeon](05_simeon_1.jpg)  
+![Month 5 Simeon](media/05_simeon_1.jpg)  
 **Figure 22.** *Simeon: calendar month region (5th Noah / 11th Moses).*
 
-![Simeon base star region](05_simeon_2.jpg)  
+![Simeon base star region](media/05_simeon_2.jpg)  
 **Figure 23.** *Simeon: base star region.*
 
-![Simeon: sword, anger, slain](05_simeon_3.jpg)  
+![Simeon: sword, anger, slain](media/05_simeon_3.jpg)  
 **Figure 24.** *Simeon: sword, anger, slain.*
 
-![Simeon: slain man 1](05_simeon_4.jpg)  
+![Simeon: slain man 1](media/05_simeon_4.jpg)  
 **Figure 25.** *Simeon: slain man 1.*
 
-![Simeon: slain man 2](05_simeon_5.jpg)  
+![Simeon: slain man 2](media/05_simeon_5.jpg)  
 **Figure 26.** *Simeon: slain man 2.*
 
-![Simeon: slain man 3](05_simeon_6.jpg)  
+![Simeon: slain man 3](media/05_simeon_6.jpg)  
 **Figure 27.** *Simeon: slain man 3.*
 
 Leah:
@@ -591,10 +591,10 @@ Moses:
 > And His judgments with Israel.”  
 > Deut 33:20-21  
 
-![Month 6 Gad](06_gad_1.jpg)  
+![Month 6 Gad](media/06_gad_1.jpg)  
 **Figure 28.** *Gad: calendar month region (6th Noah / 12th Moses).*
 
-![Gad star region with lion](06_gad_2.jpg)  
+![Gad star region with lion](media/06_gad_2.jpg)  
 **Figure 29.** *Gad: star region with lion shape.* “He lies down as a lion” (Deut 33:20).
 
 Leah:
@@ -681,10 +681,10 @@ Moses:
 Moses, Aaron, and the priesthood descend from the tribe of Levi.  Jacob's blessing shows that Levi was dispersed in Jacob and scattered in Israel as Levitical priests.
 
 
-![Month 13 Levi](13_Levi_1.jpg)  
+![Month 13 Levi](media/13_Levi_1.jpg)  
 **Figure 30.** *Levi: calendar month region (13th Moses).* Image pending.
 
-![Levi base star region](13_levi_2.jpg)  
+![Levi base star region](media/13_levi_2.jpg)  
 **Figure 31.** *Levi: base star region.* Image pending.
 
 
@@ -880,14 +880,14 @@ Moses of Joseph - Ephraim's dad:
 - ten-thousands of Ephraim
 
 
-![Month 7 Ephraim](07_ephraim_1.jpg)  
+![Month 7 Ephraim](media/07_ephraim_1.jpg)  
 **Figure 32.** *Ephraim: calendar month region (7th Noah / 1st Moses).*
 
 - Between Gad and Ephraim there seems to be a jump in the region that was being observed.   Within this region an additional month was attached (Levi) on in order to keep the lunar and solar calendars in sync with spring equinox.  The padded month would represent Levi/attached.
-![Month 7 Ephraim](07_ephraim_1.1.jpg)  
+![Month 7 Ephraim](media/07_ephraim_1.1.jpg)  
 **Figure 33.** *Ephraim: calendar month region (7th Noah / 1st Moses) - padded Levi month.*
 
-![Ephraim base star region](07_ephraim_2.jpg)  
+![Ephraim base star region](media/07_ephraim_2.jpg)  
 **Figure 34.** *Ephraim: base star region.*
 - Several blessings pertain to Joseph and his double portion through his two sons, which become the tribes of Ephraim and Manasseh.   Ephraim meaning double-fruit could have related to the firstfruits (בִּכּוּרִים) which is also Passover in calendar terms.  The feast of first fruits was not just `fruit` as in the sense of Ephraim's name but at that time of year the main crop was barley and early flax.  
 > Joseph named the firstborn Manasseh,  
@@ -899,7 +899,7 @@ Moses of Joseph - Ephraim's dad:
   - Manasseh forgetting the past trouble winter months.
 - The ten-thousands of Ephraim and thousands of Manasseh may relate to the dense star regions associated with these months, as shown in the image above.
 
-![Ephraim Ox](07_ephraim_3.jpg)  
+![Ephraim Ox](media/07_ephraim_3.jpg)  
 **Figure 35.** *Ephraim: Ox and horns*
 
 - Earth's orbit and rotation cause this "Ox" region to move or set toward the western horizon. This may allude to "pushing the peoples all at once to the ends of the earth/land." 
@@ -929,10 +929,10 @@ Moses of Joseph - Ephraim's dad:
 
 The verses for Joseph are in the Ephraim section above.
 
-![Month 8 Manasseh](08_manasseh_1.jpg)  
+![Month 8 Manasseh](media/08_manasseh_1.jpg)  
 **Figure 36.** *Manasseh: calendar month region (8th Noah / 2nd Moses).*
 
-![Manasseh base star region](07_ephraim_2.jpg)  
+![Manasseh base star region](media/07_ephraim_2.jpg)  
 **Figure 37.** *Manasseh: base star region.* Same image as Figure 34, shared with Ephraim; image pending.
 
 ---
@@ -976,13 +976,13 @@ Moses:
 > And he dwells between His shoulders.”  
 > Deuteronomy 33:12  
 
-![Month 9 Benjamin](09_benjamin_1.jpg)  
+![Month 9 Benjamin](media/09_benjamin_1.jpg)  
 **Figure 38.** *Benjamin: calendar month region (9th Noah / 3rd Moses).*
 
-![Month 9 Benjamin base star region](09_benjamin_2.jpg)  
+![Month 9 Benjamin base star region](media/09_benjamin_2.jpg)  
 **Figure 39.** *Benjamin: base star region.*
 
-![Month 9 Benjamin wolf](09_benjamin_3.jpg)  
+![Month 9 Benjamin wolf](media/09_benjamin_3.jpg)  
 **Figure 40.** *Benjamin: wolf.*
 
 Rachel
@@ -1047,21 +1047,21 @@ Moses:
 > Deuteronomy 33:22  
 
 
-![Month 10 Dan](10_dan_1.jpg)   
+![Month 10 Dan](media/10_dan_1.jpg)   
 **Figure 41.** *Dan: calendar month region (10th Noah / 4th Moses).*
 
-![Month 10 Dan Base star region](10_dan_2.jpg)  
+![Month 10 Dan Base star region](media/10_dan_2.jpg)  
 **Figure 42.** *Dan: base star region.*
 
-![Month 10 Dan Serpent](10_dan_3.jpg)  
+![Month 10 Dan Serpent](media/10_dan_3.jpg)  
 **Figure 43.** *Dan: horned adder serpent.*
  - Greek and Roman culture saw this horned adder head as one of the claws of the crab.
 
-![Month 10 Dan Lion](10_dan_4.jpg)  
+![Month 10 Dan Lion](media/10_dan_4.jpg)  
 **Figure 44.** *Dan: lion*
 - The lion of Dan.
 
-![Map of land of Canaan - Lion leaping from Bashan](10_dan_5.jpg)  
+![Map of land of Canaan - Lion leaping from Bashan](media/10_dan_5.jpg)  
 **Figure 45.** *Map of land of Canaan with Lion leaping from Bashan*
  - Lion leaping from Bashan is on the right.
   - The Latin word for lion is *Leo*, Greek is *léōn (Λέων)* and matches the same calendar region.
@@ -1131,16 +1131,16 @@ Moses:
 > Deut 33:24-25  
 
 
-![Month 11 Asher](11_asher_1.jpg)  
+![Month 11 Asher](media/11_asher_1.jpg)  
 **Figure 46.** *Asher: calendar month region (11th Noah / 5th Moses).*
 
-![Month 11 Asher base star region](11_asher_2.jpg)  
+![Month 11 Asher base star region](media/11_asher_2.jpg)  
 **Figure 47.** *Asher: base star region.*
 
-![Month 11 Asher Happy](11_asher_3.jpg)  
+![Month 11 Asher Happy](media/11_asher_3.jpg)  
 **Figure 48.** *Asher: happy.*
 
-![Month 11 Asher Foot dipped in oil](11_asher_4.jpg)  
+![Month 11 Asher Foot dipped in oil](media/11_asher_4.jpg)  
 **Figure 49.** *Asher: foot dipped in oil.*
 
 Leah:
@@ -1196,27 +1196,27 @@ Moses:
 > Deut 33:23  
 
 
-![Month 12 Naphtali](12_naphtali_1.jpg)  
+![Month 12 Naphtali](media/12_naphtali_1.jpg)  
 **Figure 50.** *Naphtali: calendar month region (12th Noah / 6th Moses).*
 
-![Month 12 Naphtali base star region](12_naphtali_2.jpg)  
+![Month 12 Naphtali base star region](media/12_naphtali_2.jpg)  
 **Figure 51.** *Naphtali: base star region.*
 
-![Month 12 Naphtali Doe 1](12_naphtali_3.jpg)  
+![Month 12 Naphtali Doe 1](media/12_naphtali_3.jpg)  
 **Figure 52.** *Naphtali: Doe 1.*
 
-![Month 12 Naphtali Doe 2](12_naphtali_4.jpg)  
+![Month 12 Naphtali Doe 2](media/12_naphtali_4.jpg)  
 **Figure 53.** *Naphtali: Doe 2.*
 
-![Month 12 Naphtali Doe 3](12_naphtali_5.jpg)  
+![Month 12 Naphtali Doe 3](media/12_naphtali_5.jpg)  
 **Figure 54.** *Naphtali: Doe 3.*
 
-![Month 12 Naphtali Wrestle Twist](12_naphtali_6.jpg)  
+![Month 12 Naphtali Wrestle Twist](media/12_naphtali_6.jpg)  
 **Figure 55.** *Naphtali: Wrestle/Twist.*
 - This Alef-Tav-Calendar region shows letters `Khet`, `Tet`, `Yod`.
 - Paleo Hebrew Letter `Tet` which has the sense of `twisting`.  The following Figures (56,57,58) show the Letter, the drop-whorl for `twisting` yarn, and the Saw Scaled Viper `twists` it's body to make a warning sound.
 
-![Paleo Hebrew Letter Tet](12_Tet1.png)  
+![Paleo Hebrew Letter Tet](media/12_Tet1.png)  
 **Figure 56.** *Paleo Hebrew Letter `Tet`.*
 - Similar to how `Alef` means `Ox`. If we were to find a word in scripture that matches `Tet` we find `twisted`.
 
@@ -1225,17 +1225,17 @@ Moses:
 > And all the women whose hearts stirred with wisdom `twisted-yarn` (טָו֑וּ) of goats’ hair. 
 > (Exodus 35:25–26)
 
-![Drop Whorl for twisting yarn](12_Tet2.png)  
+![Drop Whorl for twisting yarn](media/12_Tet2.png)  
 **Figure 57.** *Drop Whorl to `twist` loose threads into yarn.*
 - Resembles the Paleo Hebrew Letter Tet - Fig 56
 - Sound of a soft `th` while twisting yarn.
 
-![Saw-Scaled viper twists for warning sound](12_Tet3.png)  
+![Saw-Scaled viper twists for warning sound](media/12_Tet3.png)  
 **Figure 58.** *Saw Scaled Viper - `twists` to make a `ttttt` warning sound.*
 - Sound of scales may resemble the sound of Paleo Hebrew Letter Tet even a double `tt` sound - Fig 56
 - The shape on the head of the viper has some resemblance to the Paleo Hebrew letter Tet - Fig 56
 
-![Month 12 Naphtali Map](12_Naphtali_Israel_Map.jpg)  
+![Month 12 Naphtali Map](media/12_Naphtali_Israel_Map.jpg)  
 **Figure 59.** *Naphtali: Map.*
 
 Rachel:
