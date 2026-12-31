@@ -681,11 +681,9 @@ Moses:
 Moses, Aaron, and the priesthood descend from the tribe of Levi.  Jacob's blessing shows that Levi was dispersed in Jacob and scattered in Israel as Levitical priests.
 
 
-![Month 13 Levi](media/13_Levi_1.jpg)  
-**Figure 30.** *Levi: calendar month region (13th Moses).* Image pending.
+**Figure 30.** *Levi: calendar month region (13th Moses).* Pending - image region not found.
 
-![Levi base star region](media/13_levi_2.jpg)  
-**Figure 31.** *Levi: base star region.* Image pending.
+**Figure 31.** *Levi: base star region.* Pending - image region not found.
 
 
 Leah:
