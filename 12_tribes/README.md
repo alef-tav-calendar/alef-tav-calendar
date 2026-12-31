@@ -1242,7 +1242,7 @@ Rachel:
  - wrestlings/twistings - found; the region of Tet is between Khet and Yod
 
 Jacob:
-- doe let loose - two found.
+- doe let loose - three found.
 
 Moses
 - sea/west and the south.
